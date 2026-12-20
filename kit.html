@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IA que Vende · 300 comandos de IA para pequenos negócios</title>
+<meta name="description" content="Guia + 300 comandos prontos para usar ChatGPT, Claude e Gemini no seu pequeno negócio: posts, WhatsApp, descrições, promoções e rotina. R$ 27, entrega imediata em PDF.">
+<meta property="og:title" content="IA que Vende · 300 comandos de IA para pequenos negócios">
+<meta property="og:description" content="Copie, cole e adapte: posts, respostas de WhatsApp, descrições e promoções em minutos. R$ 27.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--deep:#0f3d3e;--teal:#1f7a6d;--mint:#9be3c9;--gold:#ffd166;--ink:#16222a;--muted:#56666a;--bg:#ffffff;--soft:#f1f8f5}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1120px;margin:0 auto;padding:0 18px}
+.btn{display:inline-block;background:var(--gold);color:#1b1600;font-weight:800;font-size:18px;text-decoration:none;padding:16px 28px;border-radius:12px;box-shadow:0 6px 0 #c79a2a;transition:transform .1s}
+.btn:hover{transform:translateY(-2px)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.small{font-size:14px;color:var(--muted)}
+/* hero */
+.hero{background:linear-gradient(155deg,#0b2f30 0%,var(--deep) 45%,var(--teal) 100%);color:#fff;padding:56px 0 64px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.tag{color:var(--mint);font-weight:600;font-size:15px;margin:0 0 12px}
+h1{font-size:clamp(34px,5.2vw,52px);line-height:1.05;margin:0 0 18px;font-weight:800}
+h1 em{font-style:normal;color:var(--gold)}
+.hero p.lead{font-size:20px;color:#dff2ec;margin:0 0 26px;max-width:34em}
+.hero .small{color:#bfe3d7;margin-top:14px}
+/* hero picture: phone chat */
+.pic{position:relative;justify-self:center;width:min(360px,100%)}
+.book{position:absolute;left:-30px;top:40px;width:150px;aspect-ratio:3/4;border-radius:10px;background:linear-gradient(160deg,#14595b,#1f7a6d);box-shadow:0 18px 40px rgba(0,0,0,.35);padding:16px;color:#fff;transform:rotate(-8deg);z-index:0}
+.book b{display:block;font-size:24px;line-height:1.05}
+.book b i{font-style:normal;color:var(--gold)}
+.book span{font-size:11px;color:var(--mint)}
+.phone{position:relative;z-index:1;margin-left:70px;background:#0b1416;border-radius:34px;padding:12px;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.screen{background:#eae6df;border-radius:24px;padding:14px 12px;display:flex;flex-direction:column;gap:9px;min-height:380px}
+.top{background:var(--teal);color:#fff;margin:-14px -12px 4px;padding:12px 14px;border-radius:24px 24px 0 0;font-size:14px;font-weight:600}
+.msg{max-width:88%;padding:8px 11px;border-radius:10px;font-size:13.5px;line-height:1.4;color:#1d2b2c}
+.me{align-self:flex-end;background:#d7f7c8}
+.ai{align-self:flex-start;background:#fff}
+.ai b{color:var(--teal)}
+/* sections */
+section{padding:64px 0}
+h2{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0 0 16px}
+.sub{color:var(--muted);font-size:19px;margin:0 0 30px;max-width:40em}
+.pain{background:var(--soft)}
+.pains{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.pains div{background:#fff;border-radius:14px;padding:18px 20px;font-size:17px}
+.pains b{display:block;font-size:19px;margin-bottom:4px}
+.cats{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:12px;counter-reset:c}
+.cats div{display:flex;gap:14px;align-items:flex-start;border-bottom:1px solid #e3ece8;padding:12px 0}
+.cats div::before{counter-increment:c;content:counter(c);flex:none;width:34px;height:34px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:800}
+.cats b{display:block}
+.cats span{color:var(--muted);font-size:15px}
+/* examples */
+.ex{background:var(--deep);color:#fff}
+.ex .sub{color:#cfe9e1}
+.exs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:16px}
+.exs article{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:20px}
+.exs h3{margin:0 0 8px;font-size:15px;color:var(--mint);font-weight:600}
+.exs p{margin:0;font-size:16px}
+.ph{background:rgba(255,209,102,.25);color:var(--gold);border-radius:4px;padding:0 3px}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px}
+.steps div{border-top:5px solid var(--teal);padding-top:14px}
+.steps b{font-size:22px;display:block;margin-bottom:4px}
+/* for whom */
+.who{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:20px}
+.who div{border-radius:14px;padding:22px}
+.yes{background:var(--soft)}
+.no{background:#fbf3f1}
+.who ul{margin:0;padding-left:20px}
+.who li{margin:6px 0}
+/* offer */
+.offer{background:linear-gradient(155deg,#0b2f30,var(--deep) 50%,var(--teal));color:#fff;text-align:center}
+.box{background:#fff;color:var(--ink);max-width:560px;margin:0 auto;border-radius:20px;padding:34px clamp(18px,5vw,40px);box-shadow:0 30px 60px rgba(0,0,0,.3)}
+.box ul{text-align:left;list-style:none;padding:0;margin:0 0 22px}
+.box li{padding:8px 0 8px 30px;position:relative;border-bottom:1px solid #edf2f0}
+.box li::before{content:"✓";position:absolute;left:0;color:var(--teal);font-weight:800}
+.price{font-size:64px;font-weight:800;line-height:1;color:var(--deep);margin:6px 0}
+.price small{font-size:22px;vertical-align:top}
+.guar{display:flex;gap:14px;align-items:center;text-align:left;background:var(--soft);border-radius:12px;padding:14px 16px;margin-top:22px;font-size:15px}
+.guar span{font-size:32px}
+/* faq */
+details{border-bottom:1px solid #e3ece8;padding:16px 0}
+summary{font-weight:600;font-size:18px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--teal);font-size:24px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{background:#0b2f30;color:#9fbcb3;text-align:center;font-size:14px;padding:28px 18px 90px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(11,47,48,.96);padding:10px 16px;display:none;justify-content:center;gap:14px;align-items:center;z-index:5;color:#fff}
+.sticky .btn{padding:12px 20px;font-size:16px;box-shadow:none}
+@media(max-width:820px){
+ .hero .w{grid-template-columns:minmax(0,1fr)}
+ .pic{margin-top:8px}
+ .book{left:0;width:120px}
+ .phone{margin-left:60px}
+ .sticky{display:flex}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hero"><div class="w">
+ <div>
+  <p class="tag">Para quem vende pelo Instagram, WhatsApp ou balcão</p>
+  <h1>Use a IA para vender mais, <em>sem entender nada de tecnologia</em>.</h1>
+  <p class="lead">Um guia simples + 300 comandos prontos para ChatGPT, Claude e Gemini. Você copia, troca o que está entre colchetes e recebe posts, respostas de WhatsApp, descrições e promoções em minutos.</p>
+  <a class="btn" href="https://pay.cakto.com.br/4fucuy5_1510892">Quero o kit por R$ 27</a>
+  <p class="small">PDF com acesso imediato no e-mail · Garantia de 7 dias</p>
+ </div>
+ <div class="pic" aria-hidden="true">
+  <div class="book"><span>KIT PRÁTICO</span><b>IA que <i>Vende</i></b><span>300 comandos</span></div>
+  <div class="phone"><div class="screen">
+   <div class="top">Assistente de IA</div>
+   <div class="msg me">Escreva uma legenda curta para a foto do meu bolo de pote de ninho com morango. Termine com uma pergunta.</div>
+   <div class="msg ai">Cremoso por fora, surpresa por dentro 🍓 Nosso bolo de pote de ninho com morango é feito no dia, com fruta fresquinha. <b>Qual sabor você quer ver na próxima fornada?</b></div>
+   <div class="msg me">Agora uma mensagem de WhatsApp para quem perguntou o preço e sumiu.</div>
+   <div class="msg ai">Oi! Separei uma foto do bolo de hoje para você 😊 Ainda tenho 4 unidades. Quer que eu reserve uma?</div>
+  </div></div>
+ </div>
+</div></header>
+
+<section class="pain"><div class="w">
+ <h2>Você já passou por isso?</h2>
+ <p class="sub">A IA pode resolver boa parte, mas só se você souber o que pedir. É isso que o kit entrega pronto.</p>
+ <div class="pains">
+  <div><b>"O que eu posto hoje?"</b>Você abre o Instagram, fica olhando para a tela e desiste.</div>
+  <div><b>WhatsApp lotado</b>As mesmas perguntas o dia todo, e cliente que some depois do preço.</div>
+  <div><b>Texto que não vende</b>Descrições e legendas que não mostram o valor do que você faz.</div>
+  <div><b>Testou a IA e não gostou</b>Pediu algo vago e recebeu uma resposta genérica, sem a cara do seu negócio.</div>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <h2>O que tem no kit</h2>
+ <p class="sub">Um guia "Comece por aqui" e 300 comandos organizados em 10 seções de 30, cada um com espaços para você preencher com os dados do seu negócio.</p>
+ <div class="cats">
+  <div><p><b>Instagram: posts e legendas</b><span>Ideias, legendas, carrosséis, bio e calendário.</span></p></div>
+  <div><p><b>Stories e Reels</b><span>Roteiros curtos, ganchos, enquetes e sequências que vendem.</span></p></div>
+  <div><p><b>WhatsApp: atendimento</b><span>Boas-vindas, respostas rápidas, reclamações, cobranças.</span></p></div>
+  <div><p><b>WhatsApp: vendas e follow-up</b><span>Orçamentos, "vou pensar", "está caro", recuperação de clientes.</span></p></div>
+  <div><p><b>Descrições de produtos</b><span>Catálogo, marketplace, cardápio, perguntas frequentes.</span></p></div>
+  <div><p><b>Promoções e datas</b><span>Campanhas do ano inteiro, cupons e combos sem prejuízo.</span></p></div>
+  <div><p><b>Clientes e avaliações</b><span>Pós-venda, Google, fidelidade e indicação.</span></p></div>
+  <div><p><b>Preço e finanças simples</b><span>Precificação, margem, custos e metas em linguagem fácil.</span></p></div>
+  <div><p><b>Organização e rotina</b><span>Checklists, agenda e planejamento da semana.</span></p></div>
+  <div><p><b>Ideias e crescimento</b><span>Novos produtos, parcerias, anúncios e próximos passos.</span></p></div>
+ </div>
+</div></section>
+
+<section class="ex"><div class="w">
+ <h2>Veja 3 comandos do kit</h2>
+ <p class="sub">Exatamente como estão no PDF. O que está destacado você troca pelo seu negócio.</p>
+ <div class="exs">
+  <article><h3>Seção 1 · Instagram</h3><p>Crie 5 legendas diferentes para o mesmo post de <span class="ph">[produto]</span>: uma divertida, uma emocional, uma direta, uma informativa e uma de urgência.</p></article>
+  <article><h3>Seção 4 · WhatsApp</h3><p>Escreva uma resposta para o cliente que diz 'vou pensar', ajudando a decidir sem pressionar.</p></article>
+  <article><h3>Seção 8 · Preço</h3><p>Me ajude a calcular o preço de venda de <span class="ph">[produto]</span>. Custos: <span class="ph">[materiais]</span>, <span class="ph">[embalagem]</span>, <span class="ph">[tempo gasto]</span>, e quero lucro de <span class="ph">[x%]</span>.</p></article>
+ </div>
+</div></section>
+
+<section><div class="w">
+ <h2>Como funciona</h2>
+ <div class="steps">
+  <div><b>1. Receba o PDF</b>Logo após o pagamento, o link de acesso chega no seu e-mail.</div>
+  <div><b>2. Escolha o comando</b>Ache pelo assunto: post, WhatsApp, preço, promoção…</div>
+  <div><b>3. Copie, adapte e use</b>Cole na IA gratuita que preferir, troque os colchetes e pronto.</div>
+ </div>
+</div></section>
+
+<section class="pain"><div class="w">
+ <h2>Para quem é</h2>
+ <div class="who">
+  <div class="yes"><b>É para você se…</b><ul><li>Tem um pequeno negócio, é MEI ou vende por conta própria.</li><li>Vende pelo Instagram, WhatsApp, marketplace ou balcão.</li><li>Quer usar IA mas não sabe por onde começar.</li><li>Quer economizar tempo com textos do dia a dia.</li></ul></div>
+  <div class="no"><b>Não é para você se…</b><ul><li>Procura promessa de dinheiro fácil ou resultado garantido.</li><li>Quer um curso em vídeo ou mentoria individual.</li><li>Já domina engenharia de prompts e automações avançadas.</li></ul></div>
+ </div>
+</div></section>
+
+<section class="offer" id="oferta"><div class="w">
+ <div class="box">
+  <p class="small" style="margin:0">Kit completo</p>
+  <h2 style="margin:6px 0 0">IA que Vende</h2>
+  <div class="price"><small>R$</small>27</div>
+  <p class="small" style="margin:0 0 20px">no Pix ou em até 12x no cartão</p>
+  <ul>
+   <li>Guia "Comece por aqui" para quem nunca usou IA</li>
+   <li>300 comandos prontos em 10 seções</li>
+   <li>Comando de contexto que deixa as respostas com a cara do seu negócio</li>
+   <li>Plano para a sua primeira semana</li>
+   <li>Funciona no ChatGPT, Claude e Gemini, inclusive nas versões gratuitas</li>
+  </ul>
+  <a class="btn" href="https://pay.cakto.com.br/4fucuy5_1510892">Quero o kit agora</a>
+  <div class="guar"><span>🛡️</span><div><b>Garantia de 7 dias.</b> Se não gostar, peça o reembolso em até 7 dias pela Cakto. Simples assim.</div></div>
+ </div>
+</div></section>
+
+<section><div class="w" style="max-width:800px">
+ <h2>Perguntas frequentes</h2>
+ <details><summary>Preciso pagar alguma IA?</summary><p>Não. Os comandos funcionam nas versões gratuitas do ChatGPT, Claude e Gemini. Basta criar uma conta com seu e-mail.</p></details>
+ <details><summary>Como recebo o kit?</summary><p>É um PDF. Assim que o pagamento é aprovado, você recebe no e-mail um link para abrir e baixar. No Pix, a aprovação costuma ser imediata.</p></details>
+ <details><summary>Serve para o meu tipo de negócio?</summary><p>Os comandos foram escritos para qualquer pequeno negócio: comida, beleza, moda, artesanato, serviços, lojas. Você preenche os colchetes com os dados do seu.</p></details>
+ <details><summary>Funciona no celular?</summary><p>Sim. Você lê o PDF no celular e usa a IA pelo aplicativo ou pelo navegador.</p></details>
+ <details><summary>A IA vai fazer tudo sozinha?</summary><p>Não. Ela faz o rascunho rápido e você revisa e coloca o seu jeito. O guia ensina como pedir ajustes e quais cuidados ter.</p></details>
+ <details><summary>E se eu não gostar?</summary><p>Você tem 7 dias de garantia. Peça o reembolso pela Cakto e recebe o valor de volta.</p></details>
+</div></section>
+
+<footer>IA que Vende · Pagamento seguro processado pela Cakto<br>Este produto não garante resultados de vendas: o resultado depende do uso e do seu negócio.</footer>
+
+<div class="sticky"><span>Kit IA que Vende · <b>R$ 27</b></span><a class="btn" href="https://pay.cakto.com.br/4fucuy5_1510892">Quero o kit</a></div>
+</body>
+</html>
